@@ -1,0 +1,11 @@
+{
+  "version": "1.2.5",
+  "notes": "Odiseo 1.2.5\n\n### Cambiado\n\n- **Gemini gratuito otra vez**: el modelo sugerido vuelve a `gemini-3.6-flash` (~1-2 s con la key free). `gemini-3.5-flash` sigue disponible y es un poco más rápido; 3.7/3.8 y Gemini 4 quedan como opciones avanzadas, con aviso en la UI. La key del llavero sigue siendo la fuente de verdad en la app instalada; los clientes pueden pagar su propia API.\n- **Cards más diferenciadas**: Base usa una gradient fría y acento azul, Pro una cálida con acento dorado y brillo, y Max mantiene el fondo oscuro con oro. Cada card lleva una pequeña barra de escalón al lado de la marca.\n- **Swiper con difuminado lateral**: máscara degradada en ambos bordes para que las cards se corten suavemente al desplazarse.",
+  "pub_date": "2026-11-29T04:07:48.095Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUamlxdTZMTlhPaStOS210M0VYRmtDcjNZNjhoT1p0aGxYUE9TK002OXVBRjZIN0RNV1JKb0VhR1A3M3l2cGtIbElnOUtjejRjS2loRlFIQUEwUzFKQkZETnRLMWRmc0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTI1MjY4CWZpbGU6T2Rpc2VvXzEuMi41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuNQptbXVSM2tXSnhad2dRRUYwWDQ2RExMS21CaEN0Q0pjSW14Y3NnSzFlSjNMOVNNekM3dmI1dXFaOEhadm16c1F0aXkwZ1ZFZkV0a1NVYXhGRmFKS3JBQT09Cg==",
+      "url": "https://github.com/liquidsnk86/odiseo-updater/releases/download/v1.2.5/Odiseo_1.2.5_x64-setup.exe"
+    }
+  }
+}
