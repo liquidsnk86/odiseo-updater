@@ -1,0 +1,11 @@
+{
+  "version": "1.2.8",
+  "notes": "Odiseo 1.2.8\n\n### Agregado\n\n- **Plan Max 2**: la card Max gira en 3D y muestra el dorso con Max 2 ($180.000/mes, link de Mercado Pago). Límites por plan ahora visibles: expedientes por sync, fallos y lecturas de documentos por mes.\n- **Cuota de lecturas de documentos**: contador mensual por plan en Supabase (`consume_odiseo_doc_read`), con enforcement en la app antes de leer PDFs/documentos.\n- **`search_causas`**: búsqueda acotada por texto en causas locales para evitar volcar toda la tabla; `list_causas` ahora acepta `limit`.\n\n### Cambiado\n\n- **Lectura de PDFs/documentos con Gemini**: `read_pdf_file` y `read_fallo_pdf` requieren proveedor Gemini y consumen una lectura del plan. Si el proveedor activo no es Gemini, la app indica cambiarlo en Configuración.\n- **Cards de planes**: se reemplazó el selector “Duplicar uso de IA” por límites claros (expedientes, fallos, lecturas). Los botones “Pagar” en cards claras se ven negros.\n- **Agente más enfocado al estudio**: se quitaron `web_search`, `web_fetch` y `web_search_cache` del tooling del agente. El navegador integrado sigue disponible para flujos del estudio.\n- **SQL canónico de planes/licencia**: `supabase/odiseo_max2_lecturas.sql` concentra el modelo actual (Max 2, lecturas, checkout, MP/RLS); los SQLs anteriores quedaron marcados como legacy.\n\n### Corregido\n\n- **Nuevo chat**: cerrar el aviso de contexto ya no deja la UI en un estado inconsistente; el aviso se resetea correctamente al iniciar una conversación nueva.",
+  "pub_date": "2026-11-29T23:00:12.245Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUamlxdTZMTlhPaTVGVGlkVmRVb25zbEx0YmRGekxwVmUrY0xhVVBBRXV3UGNnbytPdXZJalVsaUZQN1pWSkI0eWl2aHJtMWhBekxSaGFQNDQ4Z1NOUERRakFqSitpYndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTkzMjEyCWZpbGU6T2Rpc2VvXzEuMi44X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuOApBbUx5enlyaXVnbis3Nk9LS2JMLzNqY0UvbkU5WnlYUDVOd0c0V3JTa280ZTBLeFpRTEtUMkNxR1B6RDVqL0xMcGo5Z2p2VjRMRmJrbUdhaVViUThDZz09Cg==",
+      "url": "https://github.com/liquidsnk86/odiseo-updater/releases/download/v1.2.8/Odiseo_1.2.8_x64-setup.exe"
+    }
+  }
+}

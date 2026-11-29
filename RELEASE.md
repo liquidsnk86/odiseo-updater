@@ -1,28 +1,27 @@
-# Odiseo 1.2.0
+# Odiseo 1.2.8
 
-Publicada el 24 de noviembre de 2026.
+Publicada el 29 de noviembre de 2026.
 
-Esta versión suma los tres planes de suscripción, renueva la pantalla de
-precios y simplifica la activación de licencias.
+Esta versión suma el plan Max 2, hace visibles los límites por plan, agrega
+cuota mensual de lecturas de documentos con Gemini y simplifica el tooling del
+agente para enfocarlo en el trabajo del estudio.
 
 ## Novedades
 
-- **Tres planes mensuales**: Base, Pro y Max, cada uno con su link de pago, sus
-  beneficios y sus límites.
-- **Pricing en carrusel**: compará los planes de un vistazo y elegí el que
-  necesitás.
-- **Suscripción más simple**: el pago actualiza la licencia automáticamente;
-  en la app alcanza con apretar **Ya tengo suscripción** para refrescarla.
-- **Prueba gratuita de 7 días**, administrada por Odiseo.
-- **Métricas automáticas**: el envío ocurre en segundo plano cada 15 minutos y
-  los avisos se ven en Diagnóstico.
-- **Ajustes visuales**: el sidebar, el calendario y el recorrido inicial
-  volvieron al diseño anterior, y el hover de las opciones ya no mueve la
-  pantalla.
+- **Plan Max 2**: la card Max gira en 3D y muestra Max 2 ($180.000/mes), con
+  link de pago y límites visibles.
+- **Límites por plan**: expedientes por sync, fallos y lecturas de documentos
+  por mes, mostrados en las cards.
+- **Lecturas de documentos con Gemini**: PDFs/documentos se leen con Gemini y
+  consumen cuota mensual según el plan.
+- **Búsqueda de causas más precisa**: `search_causas` evita volcar toda la
+  tabla; `list_causas` acepta límite.
+- **Agente más enfocado**: se quitaron las herramientas de búsqueda web
+  general; el navegador integrado sigue disponible para flujos del estudio.
 
 ## Cómo actualizar
 
 Abrí Odiseo y entrá a **Configuración → Acerca de → Buscar actualizaciones**.
 La descarga se verifica con la clave pública de la app antes de instalarse.
 
-Si preferís instalar manualmente, el instalador está en `v1.2.0/`.
+Si preferís instalar manualmente, el instalador está en `v1.2.8/`.
