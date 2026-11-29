@@ -1,0 +1,11 @@
+{
+  "version": "1.2.6",
+  "notes": "Odiseo 1.2.6\n\n### Agregado\n\n- **Aviso automático de actualizaciones**: al arrancar se consulta el manifiesto firmado y, si hay una versión nueva, aparece un diálogo para instalarla o posponerla. Si la consulta falla (sin conexión, por ejemplo), la app sigue normal y el panel manual muestra el detalle.\n\n### Cambiado\n\n- **Notas de actualización en Markdown**: tanto en el diálogo como en Configuración → Acerca de, las notas se renderizan con estilos (títulos, negritas, listas y código) en vez de texto crudo.\n\n### Corregido\n\n- **Link del Max con IA duplicada**: Supabase no permite insertar el plan `max_ia` por el check `plans_id_check`. El link `ODISEO-MAX-2` ($180.000) queda como fallback dentro de la app y se puede sobreescribir con `ODISEO_CHECKOUT_URL_MAX_IA`. El SQL ya no intenta crear ese plan.",
+  "pub_date": "2026-11-29T09:16:30.726Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUamlxdTZMTlhPaTY4MmNNNEJuemJyTmxFUzJIYlZvczI3SnhQUFZqazdqQUhkNmdYTEFGd2w1cmtBYzRTYWRHU1cxWndxc1p0ZnQ0dE9ZcUdzVFVJTWVkVVo2NFlNY1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQzNzkwCWZpbGU6T2Rpc2VvXzEuMi42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuNgpzWTlhZ2tIUGRJT2ZXRlFUWFEwN1Zub2hDRSt6M3duMU5iNGlKazVRSTZMZGF6WmFsU2NhVDR6NzJkNHhLNGtmaVhsZFZtVUhCTkZWWWJWaU1BUTlBZz09Cg==",
+      "url": "https://github.com/liquidsnk86/odiseo-updater/releases/download/v1.2.6/Odiseo_1.2.6_x64-setup.exe"
+    }
+  }
+}
