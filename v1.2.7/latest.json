@@ -1,0 +1,11 @@
+{
+  "version": "1.2.7",
+  "notes": "Odiseo 1.2.7\n\n### Cambiado\n\n- **Groq vuelve a ser el predeterminado**: instalaciones nuevas y perfiles sin proveedor explícito arrancan con `gpt-oss-120b`. Gemini sigue disponible para pedidos largos y como respaldo.\n- **Compactación automática del historial**: los turnos que se caen del presupuesto se reemplazan por un resumen corto en vez de descartarse, para poder seguir chateando sin abrir una conversación nueva. El texto completo sigue en SQLite y en la UI.\n- **Segundo modelo de Groq**: si se agotan todas las keys del 120B con 429, Odiseo prueba `openai/gpt-oss-20b` (otro cupo y el doble de velocidad) antes de pasar a Gemini. Se puede elegir a mano escribiendo el modelo en Configuración → Modelo.",
+  "pub_date": "2026-11-29T17:36:36.611Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUamlxdTZMTlhPaTVMczBYUGF1MW5Ganc2dGE0S3c3SlVTbk1zN3RJdWNDMWtET3Zla2p1RkJlbzBBMnQ4L3BBM1pOWmZCQ3lhSnhDdzBZdVRTVHpoRFkycThUczArRHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTczNzk2CWZpbGU6T2Rpc2VvXzEuMi43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuNwphbDRpQkhFUHYwZ1VwaWIyZ045NlpRdlFXbXk5U1ArVzVSZTV5S3l5R2NkTFBrSWZQYTROcTRiRWw0OTRjaDZ1MkpmcURtOThJeHpFUi9ySzhlY1BBUT09Cg==",
+      "url": "https://github.com/liquidsnk86/odiseo-updater/releases/download/v1.2.7/Odiseo_1.2.7_x64-setup.exe"
+    }
+  }
+}
