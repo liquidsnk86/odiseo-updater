@@ -1,0 +1,11 @@
+{
+  "version": "1.2.10",
+  "notes": "Odiseo 1.2.10\n\n### Agregado\n\n- **Cancelar consentimiento de Google**: Configuración → Integraciones muestra un botón “Cancelar” mientras espera el redirect OAuth. Corta la espera sin borrar tokens existentes y libera el puerto de redirect para un nuevo intento.\n\n### Corregido\n\n- **Versión mostrada en “Acerca de”**: `src/version.ts` estaba en 1.2.7 aunque el instalador era 1.2.9, así que el updater parecía no funcionar. Se agregó una verificación de versión en `npm run build` para que las cuatro fuentes (package.json, Cargo.toml, tauri.conf.json y la UI) no vuelvan a desincronizarse.\n- **Prompt de Google Drive**: cuando Google está conectado, el agente aclara que el scope `drive.file` solo ve archivos creados o abiertos por Odiseo; cuando no está conectado, no ofrece tools de Google ni dice que puede acceder al Drive.",
+  "pub_date": "2026-12-01T13:39:17.371Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUamlxdTZMTlhPaXpidnlWTXNzdGJ5ejVseDExbFFOeit6c2VaTmU1Z3phQVoxZjFnNzNSSThKaFk5aDEzOS9mMXZGT2tRcW05OUNObURKdjNabFZBamZVd2R4Y1FielFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTMyMzU3CWZpbGU6T2Rpc2VvXzEuMi4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4yLjEwCmZDLzZDaHhuTlFtRVhWVzBBZCs1U2JlVCtObkRtL2szWGthdkpET1hGS3RXaTNWQzRtUzF3WEpIODB1YVdFVnNQZjBNbFpRdlNQSU1wMVRYR2tZREJBPT0K",
+      "url": "https://github.com/liquidsnk86/odiseo-updater/releases/download/v1.2.10/Odiseo_1.2.10_x64-setup.exe"
+    }
+  }
+}

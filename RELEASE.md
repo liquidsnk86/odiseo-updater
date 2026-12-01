@@ -1,41 +1,22 @@
-# Odiseo 1.2.9
+# Odiseo 1.2.10
 
-Publicada el 30 de noviembre de 2026.
+Publicada el 1 de diciembre de 2026.
 
-Esta versión agrega el resumen de PDFs desde el visor embebido y hace más
-tolerante al agente en los turnos largos, con lectura local de documentos y
-avisos claros cuando se usa el modo gratuito.
+Esta versión corrige el número de versión que mostraba el “Acerca de” (antes decía 1.2.7 aunque la app instalada era 1.2.9) y agrega un botón para cancelar la espera del consentimiento de Google.
 
 ## Novedades
 
-- **Resumir PDF desde el visor**: el visor embebido suma un botón “Resumir”
-  que extrae el texto del documento y pide el resumen al agente, sin volcar
-  todo el PDF en el chat.
-- **Lectura de PDFs sin depender de Gemini**: la extracción es local, así que
-  funciona también con Groq y OpenAI. `read_pdf_file` devuelve tramos con
-  `offset` y `max_chars`.
-- **BYOK sin cuota de documentos**: con API key propia no se descuentan las
-  lecturas mensuales del plan.
-- **Loop agéntico más tolerante**: 5 rondas con key propia y 3 en modo
-  gratuito, hasta 16 tools activas y resultados de 6.000 caracteres. Se evita
-  el corte prematuro al agendar o consultar.
-- **Cierre con resultado confirmado**: si el modelo no redacta el cierre,
-  `tool_result_digest` muestra el último resultado exitoso.
-- **Precarga de Google separada**: Calendar, Drive y Sheets se activan solo
-  cuando corresponde.
-- **Tooling de Iurix más claro**: `iurix_expediente` e `iurix_pdf` distinguen
-  actuación (`act`) de escrito (`escId`).
+- **Cancelar consentimiento de Google**: mientras Integraciones espera el redirect OAuth hay un botón “Cancelar”. No borra tokens existentes y libera el puerto de redirect para volver a intentar.
+- **Versión confiable**: `src/version.ts` pasó a 1.2.10 y `npm run build` falla si package.json, Cargo.toml, tauri.conf.json y la UI dejan de coincidir.
 
 ## Correcciones
 
-- **PDFs de fallos con Groq**: el texto se recorta según el proveedor para
-  evitar errores 413 por tamaño del pedido.
-- **Avisos de modo gratuito**: el chat y Configuración → Modelo explican el
-  cupo compartido y ofrecen cargar una API key propia.
+- **Updater / Acerca de**: el panel mostraba “Instalada: v1.2.7” y “Ya tenés la versión más reciente” aunque el registro de Windows indicaba 1.2.9. Era solo el número pintado en la UI; el manifiesto firmado y la pubkey son correctos.
+- **Google Drive en el prompt**: si Google no está conectado, el agente no ofrece tools `gdrive_*` ni dice que puede ver el Drive; si está conectado, aclara que el scope `drive.file` solo alcanza archivos creados o abiertos por Odiseo.
 
 ## Cómo actualizar
 
 Abrí Odiseo y entrá a **Configuración → Acerca de → Buscar actualizaciones**.
 La descarga se verifica con la clave pública de la app antes de instalarse.
 
-Si preferís instalar manualmente, el instalador está en `v1.2.9/`.
+Si preferís instalar manualmente, el instalador está en `v1.2.10/`.
