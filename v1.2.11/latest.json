@@ -1,0 +1,11 @@
+{
+  "version": "1.2.11",
+  "notes": "Odiseo 1.2.11\n\n### Agregado\n\n- **Columnas personalizadas en “Contabilidad y causas”**: el abogado puede crear columnas globales con el nombre que quiera y tipo texto o número. Los valores se guardan por causa (JSON en `causas.custom_data`) y las definiciones en `causa_column_defs`; borrar una columna elimina también sus valores.\n- **Lectura completa de Google Drive**: el scope OAuth suma `drive.readonly` (además de `drive.file` para subir archivos de la app). `gdrive_search` ya no limita a archivos propios, así que puede buscar y descargar cualquier archivo del Drive. Configuración avisa a las cuentas ya conectadas que deben reconectar para autorizar el nuevo permiso.\n\n### Cambiado\n\n- **Tooling más chico**: se quitaron `list_processes`, `system_info`, `browser_press_key`, `browser_scroll`, `browser_back` y `browser_screenshot` (42 → 36 tools). `run_powershell` sigue disponible para consultas del sistema y el navegador conserva navegación, lectura, click, escritura y cierre.\n- **Prompt del sistema**: distingue Drive completo (`drive.readonly`) de modo limitado (`drive.file`) y explica cuándo hace falta reconectar.\n\n### Corregido\n\n- **Edición parcial de causas**: editar una celda de la planilla ya no borra el resto de la fila. El `upsert` usa `COALESCE` para conservar los campos no enviados y fusiona `custom_data` en vez de reemplazarlo.",
+  "pub_date": "2026-12-02T04:09:31.354Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUamlxdTZMTlhPaS9NTWRNdnhLM3BQeTFJMm51c3N4MEZ6V0czalQ1RjVqTDhwSXN0NisvL1BsNkZIMTg5VE0zKzlGdEZmZ0J0R0ZSZkdKVjh5ejE3Z2FqNVdidW0wSGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTg0NTcxCWZpbGU6T2Rpc2VvXzEuMi4xMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4yLjExCnZDYkJiWkdNRStka0RoZ2NQR1JlbzlPSU1tUk9DUCtlUVkzQ1kyelBrUHpabUEvcy9FR2ErWVJ2SEw3ZnpaOXVKMVg3TnZPUGFyWUp2QnJUVytQVkRRPT0K",
+      "url": "https://github.com/liquidsnk86/odiseo-updater/releases/download/v1.2.11/Odiseo_1.2.11_x64-setup.exe"
+    }
+  }
+}
